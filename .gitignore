@@ -1,0 +1,10 @@
+# Local scripts excluded from GitHub
+scripts/02e_multigroup_SEMs_for_multifunctionality.R
+scripts/03e_aboveground_and_belowground_SEM.R
+scripts/05_using_coexistence_mechanisms_with_facilitation.R
+
+# Local R and RStudio files
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
